@@ -1,2 +1,2 @@
-APPCC Cocina - version 6.12
+APPCC Cocina - version 6.20
 Sube TODOS estos archivos al repositorio de GitHub (raiz).
